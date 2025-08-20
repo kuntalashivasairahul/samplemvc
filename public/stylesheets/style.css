@@ -1,0 +1,19 @@
+body {
+  padding: 50px;
+  font: 14px "Lucida Grande", Helvetica, Arial, sans-serif;
+}
+h1{
+  font-size: 24px;
+  color: #7c5151;
+}
+h2 {
+  font-size: 20px;
+  color: #7c5151;
+}
+h3 {
+  font-size: 18px;
+  color: #7c5151;
+}
+a {
+  color: #1d7699;
+}
